@@ -147,7 +147,7 @@ jobs:
           path: release-assets
           merge-multiple: true
       - name: SBOM (software bill of materials)
-        uses: anchore/sbom-action@v0.24.3
+        uses: anchore/sbom-action@v0.24.4
         with:
           path: .
           format: cyclonedx-json
